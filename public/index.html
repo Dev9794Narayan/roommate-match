@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RoomieMatch - Find your ideal roommate</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🏠 RoomieMatch</div>
+    <nav id="nav" class="nav hidden">
+      <button data-view="matches">Matches</button>
+      <button data-view="requests">Requests</button>
+      <button data-view="chat">Chat</button>
+      <button data-view="profile">My Profile</button>
+      <button id="logout" class="ghost">Logout</button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

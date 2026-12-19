@@ -1,0 +1,24 @@
+# Render Blueprint: one click deploy of web service + free PostgreSQL
+services:
+  - type: web
+    name: roommate-match
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DATABASE_SSL
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: roommate-db
+          property: connectionString
+
+databases:
+  - name: roommate-db
+    plan: free
