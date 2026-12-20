@@ -1,4 +1,4 @@
-# 🏠 RoomieMatch - Smart Roommate Matching Platform
+# 🏠 Nestify - Smart Roommate Matching Platform
 
 Full-stack app jo lifestyle, budget aur habits ke basis par compatible roommates match karta hai.
 
