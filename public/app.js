@@ -351,3 +351,9 @@
   // ---------- boot ----------
   render(token ? 'matches' : 'auth');
 })();
+const heading = document.getElementById("heading")
+const button = document.getElementById("btn")
+
+button.addEventListener("click", function(){
+heading.innerText="Welcome to Nestify"
+});
