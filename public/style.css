@@ -16,8 +16,7 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   background: var(--bg);
-  
-    background-color:blue;
+  background-color:  rgb(97, 97, 245);
   
 
   color: var(--text);
