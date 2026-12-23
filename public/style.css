@@ -26,6 +26,7 @@ body {
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
   padding: 12px 20px; background: var(--card); border-bottom: 1px solid var(--border);
   position: sticky; top: 0; z-index: 10;
+  background-color: antiquewhite;
 }
 .brand { font-weight: 800; font-size: 1.2rem; color: var(--primary); }
 .nav { display: flex; gap: 6px; flex-wrap: wrap; }
