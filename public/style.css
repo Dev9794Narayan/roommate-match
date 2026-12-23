@@ -16,6 +16,9 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   background: var(--bg), red;
+  
+    background-color: rgb(8, 136, 240);
+
   color: var(--text);
 }
 .hidden { display: none !important; }
